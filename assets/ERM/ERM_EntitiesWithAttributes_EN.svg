@@ -1023,7 +1023,7 @@
       <text x="1209.9304" xml:space="preserve" y="1351.1343" clip-path="url(#clipPath2)" stroke="none">Authority</text>
       <text x="1209.9304" xml:space="preserve" y="1365.8354" clip-path="url(#clipPath2)" stroke="none">Type*</text>
       <text x="1209.9304" xml:space="preserve" y="1380.5366" clip-path="url(#clipPath2)" stroke="none">Number*</text>
-      <text x="1209.9304" xml:space="preserve" y="1395.2378" clip-path="url(#clipPath2)" stroke="none">Subnumber</text>
+      <text x="1209.9304" xml:space="preserve" y="1395.2378" clip-path="url(#clipPath2)" stroke="none">SubNumber</text>
       <text x="1209.9304" xml:space="preserve" y="1409.939" clip-path="url(#clipPath2)" stroke="none">IssueDate*</text>
       <text x="1209.9304" xml:space="preserve" y="1424.6401" clip-path="url(#clipPath2)" stroke="none">Title</text>
       <text x="1209.9304" xml:space="preserve" y="1439.3413" clip-path="url(#clipPath2)" stroke="none">FeatureText</text>
@@ -1258,7 +1258,7 @@
       <text x="-476.4036" xml:space="preserve" y="99.3938" clip-path="url(#clipPath2)" stroke="none">SurfaceSpecificationIdentifier (VDA 231-200/300) [MaterialIdentifier]</text>
       <text x="-476.4036" xml:space="preserve" y="114.095" clip-path="url(#clipPath2)" stroke="none">Specifications (List of [Specification])</text>
       <text x="-476.4036" xml:space="preserve" y="128.7961" clip-path="url(#clipPath2)" stroke="none">AdditionalInformation [InformationSet]</text>
-      <text x="-476.4036" xml:space="preserve" y="143.4973" clip-path="url(#clipPath2)" stroke="none">AdditionalInformationText (VDA 231-200) </text>
+      <text x="-476.4036" xml:space="preserve" y="143.4973" clip-path="url(#clipPath2)" stroke="none">AdditionalInformationText (VDA 231-200)</text>
     </g>
     <g text-rendering="geometricPrecision" shape-rendering="geometricPrecision" transform="matrix(1,0,0,1,797.4778,1767.5252)" image-rendering="optimizeQuality">
       <image x="0" y="0" clip-path="url(#clipPath92)" width="229" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOUAAADSCAYAAAC1tgcDAAAFFklEQVR4Xu3cW49V&#13;&#10;RRSF0UJBbgoiFxFRSEAEBRFBRcWAAfH2//+PNVM5oQ+2BrohzMSxkhGezt68fFlV&#13;&#10;O4QxjDHGGGOMMcYYY4wxxnTMgemtHd4GtuzsI73Ea5k8OC88OB2a3pkOT0eALeki&#13;&#10;0kha2YT6yuLcbMbEmBcdm96bTk7vT6eALekifZyY3p2OjhVo4nwlYSbI1J4H5yWn&#13;&#10;p/PTx9Mn06fAlnRxcbownRsr1MSZpbbvMPPjbMgEmfoT4+Xp2vTFdGv6CtiSLm5O&#13;&#10;N6arY0V6dqwTZjZmFt2eJz9O3SfGCvLKWC+8N92ffgJ29eP0/XRnrDgvTWfGuv5l&#13;&#10;0e1pW262ZB6SI+vlsYJMjA+nx9OT6VdgS7pIH79MD8ZaYtfHuvLlrrnnbZkoD411&#13;&#10;Fs6WzJE1D0+QT6c/pj+BXaWP38aKM5vz9liL7YOxvtDuKcr8KEXn6JrCvxxrS+Yl&#13;&#10;eeFfwH9KnFlgWWR3x7pf5m55bKwPPi89m/tkPvDkopqja87JWc952fN/AWBbOsm2&#13;&#10;zDH2u7FOmx9Ox8criDKfefNVKWtYlPBino/y8yFKeKNECWVECWVECWVECWVECWVE&#13;&#10;CWVECWVECWVECWVECWVECWVECWVECWVECWVECWV2izL/tc7xIUp4I0QJZUQJZUQJ&#13;&#10;ZUQJZUQJZUQJZUQJZUQJZXaL0r/ogTdIlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBG&#13;&#10;lFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFBGlFDm&#13;&#10;tUV5cro43Zx+mJ4MUcKL2ET5aPp2+mw6Nx0b+4jynem96cJ0Y6zaU31elBcC/+73&#13;&#10;sU6WP0/fTFemM9PRsfp66TkwHRpr1abuq9Od6cH0eHo6VpzAP6WPnCofTfenW2Nd&#13;&#10;A09NR8Yeo8xkxeYBedAnY23Lu2PdLR+O9cJsTuCZR2P1kQ2ZIL8e6+h6fqyTZ5bd&#13;&#10;gbHHSc15wLvT2enSdH26PVacOSfnSAtsuzfWkTUbMkF+PNZyy9F1T/fJzaTmPODw&#13;&#10;WIXnPJyHXx7rOHttrC9KCTV/wv/Zzg4SYu6QWWQfjRXksbHPLbmZTZj56JOH5mvs&#13;&#10;6bHumfm8m5UMPJMu0keWWGLMQsuGTJB7vks+PwkzDzs41tbMCxJoPgLlaAtsSxtp&#13;&#10;JN9kstCy2F5ZkDtnE2deEIkU2N0mxHSz7yOrMcYYY4wxxhhjjDHGmP3M3w03t1L8&#13;&#10;LZN7AAAAAElFTkSuQmCC" height="210" preserveAspectRatio="none"/>
@@ -1334,11 +1334,11 @@
     </g>
     <g text-rendering="geometricPrecision" stroke-miterlimit="1.45" shape-rendering="geometricPrecision" font-family="sans-serif" transform="matrix(1,0,0,1,990,250)" stroke-linecap="butt">
       <text x="-267.7808" xml:space="preserve" y="2060.0081" clip-path="url(#clipPath2)" stroke="none">ApprovalStatusEvent</text>
-      <text x="-463.9266" xml:space="preserve" y="2086.7092" clip-path="url(#clipPath2)" stroke="none">Status* (Draft, Submitted, UnderEvaluation, Listed, Suspended, Expired, Withdrawn, Rejected) </text>
-      <text x="-463.9266" xml:space="preserve" y="2101.4104" clip-path="url(#clipPath2)" stroke="none">EffectiveDate* [Date] </text>
-      <text x="-463.9266" xml:space="preserve" y="2116.1116" clip-path="url(#clipPath2)" stroke="none">Reason </text>
-      <text x="-463.9266" xml:space="preserve" y="2130.8127" clip-path="url(#clipPath2)" stroke="none">ChangedBy [Person] </text>
-      <text x="-463.9266" xml:space="preserve" y="2145.5139" clip-path="url(#clipPath2)" stroke="none">Comment </text>
+      <text x="-463.9266" xml:space="preserve" y="2086.7092" clip-path="url(#clipPath2)" stroke="none">Status* (Draft, Submitted, UnderEvaluation, Listed, Suspended, Expired, Withdrawn, Rejected)</text>
+      <text x="-463.9266" xml:space="preserve" y="2101.4104" clip-path="url(#clipPath2)" stroke="none">EffectiveDate* [Date]</text>
+      <text x="-463.9266" xml:space="preserve" y="2116.1116" clip-path="url(#clipPath2)" stroke="none">Reason</text>
+      <text x="-463.9266" xml:space="preserve" y="2130.8127" clip-path="url(#clipPath2)" stroke="none">ChangedBy [Person]</text>
+      <text x="-463.9266" xml:space="preserve" y="2145.5139" clip-path="url(#clipPath2)" stroke="none">Comment</text>
       <text x="-463.9266" xml:space="preserve" y="2160.2151" clip-path="url(#clipPath2)" stroke="none">Attachment [Attachment]</text>
     </g>
     <g text-rendering="geometricPrecision" shape-rendering="geometricPrecision" transform="matrix(1.6211,0,0,1.6211,1048.2138,194.4035)" image-rendering="optimizeQuality">
